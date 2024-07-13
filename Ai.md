@@ -7,6 +7,7 @@
 또한 신입사원이 “왜” 정체가 발생했는지를 파악하는 것 또한 어려우며 원인 파악 정확도도 낮았습니다. 그렇기에 로그를 기반으로 정체 발생 원인 별로 이동 패턴을 분석하기 위해 로그 데이터를 3D로 구성하였습니다. 이후 Convolution Neural Network 모델을 통해 Classificiation을 진행함으로써 원인 분석 모델을 개발하였습니다.
 
 <br>
+
 ### 정체 탐지 모델 (LSTM-AE) 설명
 
 ![1-이상탐지설명](https://github.com/user-attachments/assets/485164a0-d6bb-48fe-a480-1ac06504d86a)
